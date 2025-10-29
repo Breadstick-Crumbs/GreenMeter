@@ -1,0 +1,67 @@
+# GreenMeter: Our AI Development Process
+
+## Competition Submission - Prompt Documentation
+
+### Prompt 1: Initial Concept
+```
+Hey, I want to build a carbon footprint calculator for small businesses. I'm thinking of a web app that helps them track their energy usage, transportation, and waste to calculate their environmental impact. What should I consider for the tech stack and core features?
+```
+
+**Result:** Got comprehensive tech stack recommendations and feature suggestions
+
+### Prompt 2: Project Setup
+```
+Perfect! Let's start building this. I want to use Next.js with TypeScript and Tailwind. Can you help me set up the initial project structure and create a basic layout for the carbon footprint calculator?
+```
+
+**Result:** Received complete project structure, package.json, and Tailwind configuration
+
+### Prompt 3: Main Layout Development
+```
+Yes! Let's create the main page layout. I want it to be clean and modern with sections for energy, transportation, and waste tracking. Each section should have input fields and show the calculated carbon footprint.
+```
+
+**Result:** Generated complete React component structure with state management and UI layout
+
+### Prompt 4: Component Development
+```
+Yes! Let's create all the components. I want the InputGroup to be reusable and clean, the MetricCard to show individual calculations, and the ChartCard to display data visualization. Make them look professional.
+```
+
+**Result:** Generated three complete TypeScript components with proper interfaces and styling
+
+### Prompt 5: Calculation Logic
+```
+Perfect! Now I need the actual carbon footprint calculation logic. I want to use industry-standard conversion factors for different activities. Can you create a comprehensive calculation system?
+```
+
+**Result:** Created complete calculation system with industry-standard conversion factors and helper functions
+
+### Prompt 6: Integration and API
+```
+Yes! Let's integrate the calculations and also create an API endpoint for the calculations. I want the app to work both client-side and server-side, and I'd like to add some data persistence.
+```
+
+**Result:** Integrated all components with API endpoint and real-time calculations
+
+### Prompt 7: Final Polish and Testing
+```
+This looks great! Let me test it and see if there are any issues. Can you also add some error handling and maybe a loading state? Also, I'd like to add some sample data so users can see how it works.
+```
+
+**Result:** Added comprehensive error handling, loading states, sample data functionality, and input validation
+
+## Development Summary
+
+Our team used a systematic approach with ChatGPT to build GreenMeter:
+
+1. **Concept & Planning** - Defined project scope and tech stack
+2. **Architecture** - Set up Next.js project structure with TypeScript
+3. **UI Development** - Created reusable components with Tailwind CSS
+4. **Business Logic** - Implemented carbon footprint calculations with industry standards
+5. **Integration** - Built API endpoints and real-time data flow
+6. **Quality Assurance** - Added error handling, validation, and user experience features
+
+**Total Prompts Used:** 7 strategic prompts
+**Development Time:** Streamlined through AI assistance
+**Final Result:** Production-ready carbon footprint calculator
